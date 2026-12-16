@@ -1,6 +1,6 @@
 ---
 title: "Introducing ZaakiyJS: A Compiler-First, Signal-Driven TypeScript Framework"
-published: false
+published: true
 description: "Why I built ZaakiyJS, how its compiler and native DOM reactivity work, and what its modular architecture, SSR, SEO, and developer tooling offer."
 tags:
   - javascript
