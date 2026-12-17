@@ -218,13 +218,13 @@ pnpm dev
 
 The repository uses pinned pre-release package tarballs, so this workflow does not depend on the framework's public npm publication.
 
-The framework CLI is designed around `start --project`, with Minimal, Standard and Enterprise starter presets and generators for components, features, ViewModels and other application artifacts. The intended registry-based entry point is:
+The framework CLI is designed around `start --project`, with Minimal, Standard and Enterprise starter presets and generators for components, features, ViewModels and other application artifacts. To scaffold a minimal app with the public beta, run:
 
 ```bash
-npx @zaakiyjs/cli@latest start --project my-app
+npx --yes @zaakiyjs/cli@0.1.0-beta.0 start --project my-app --template minimal --package-manager npm
 ```
 
-Use that command only once a compatible public CLI release is confirmed. Until then, the reference application above is the source-backed route to exploring the framework.
+This command pins the beta explicitly because npm’s `latest` tag still points to a placeholder release. The reference application above is an alternative if you’d rather explore an existing project.
 
 ## Is ZaakiyJS a replacement for React, Vue or Angular?
 
