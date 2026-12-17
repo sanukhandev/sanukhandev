@@ -199,7 +199,7 @@ ZaakiyJS keeps its standard compiler deterministic. Its AI direction treats mode
 
 The project also includes an [agentic development skill](https://github.com/sanukhandev/zaakiyjs/tree/main/.agents/skills/zaakiyjs-builder) intended to help coding assistants understand framework-specific conventions, scaffolding, native TSX contracts and application architecture.
 
-The [Antigravity resource page](https://zaakiy-js-home.vercel.app/antigravity/) introduces the developer tooling direction. AI optimization and broader diagnostics have their own implementation and release gates; they are not required for an ordinary browser application.
+The [Antigravity resource page](https://zaakiy-js-home.vercel.app/plugins/antigravity/) introduces the developer tooling direction. AI optimization and broader diagnostics have their own implementation and release gates; they are not required for an ordinary browser application.
 
 ## 8. How to explore ZaakiyJS today
 
