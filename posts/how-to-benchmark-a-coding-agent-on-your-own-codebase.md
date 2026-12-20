@@ -1,6 +1,6 @@
 ---
 title: "How to Benchmark a Coding Agent on Your Own Codebase"
-published: false
+published: true
 description: "A practical scorecard for testing coding agents on real changes, from browser acceptance to reviewer time and cost per accepted patch."
 tags:
   - ai
