@@ -1,6 +1,6 @@
 ---
 title: "AI Security Agents: Why Detection and Remediation Need Separate Trust Boundaries"
-published: false
+published: true
 description: "Design an AI-assisted incident response pipeline with independent evidence, scoped approvals, short-lived execution rights and safe recovery."
 tags:
   - ai
