@@ -170,6 +170,13 @@ My preferred default is a small transactional batch, stable event identities, in
 
 Retries help a pipeline survive transient failures. **Durable, atomic progress is what helps it survive them without silently corrupting data.**
 
+## Further reading
+
+- [Databricks: Zerobus persistent streams](https://docs.databricks.com/aws/en/ingestion/zerobus-persistent-streams) shows how a stream ID and durable offset let a client resume ingestion after a failure. This describes delivery to the target table, not guarantees for downstream side effects.
+- [AWS: Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) explains how to store the intent to send a message in the same transaction as the business update, and why consumers still need to handle duplicate delivery.
+
+*AI assisted with drafting this article.*
+
 ---
 
 ## About the Author
