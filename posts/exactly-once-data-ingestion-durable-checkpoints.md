@@ -1,6 +1,6 @@
 ---
 title: "Exactly-Once Data Ingestion: Why Durable Checkpoints Matter More Than Retries"
-published: false
+published: true
 description: "A practical design for replay-safe ingestion using atomic checkpoints, stable event identities, idempotent writes and crash recovery."
 tags:
   - architecture
