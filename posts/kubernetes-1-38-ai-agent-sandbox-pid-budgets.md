@@ -1,6 +1,6 @@
 ---
 title: "Kubernetes 1.38: Why AI Agent Sandboxes Need a PID Budget"
-published: false
+published: true
 description: "Design process limits for agent sandboxes and CI runners, understand Kubernetes 1.38 alpha PID controls, and test node-level capacity safely."
 tags:
   - kubernetes
