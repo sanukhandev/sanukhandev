@@ -2,7 +2,7 @@
 title: "The Cheapest LLM Is Not Always the Cheapest Next Turn"
 description: "Design cache-aware model routing for multi-turn AI agents using session affinity, switching costs, and reproducible evaluations."
 tags: [ai, architecture, llm, programming]
-published: false
+published: true
 ---
 
 A coding agent spends ten minutes reading a repository, inspecting tests and narrowing down a regression. The next user message is two words: "Go ahead."
